@@ -1,0 +1,12 @@
+brook
+Copyright (c) 2026 Irinel47. All rights reserved.
+
+You may download, install and use brook free of charge, for personal or business use, on as many computers as you like.
+
+You may not sell brook, modify it, reverse-engineer it, or distribute it in any form other than a link to its official download page: https://github.com/Irinel47/brook-app
+
+brook is provided "as is", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose and non-infringement. In no event shall the author be liable for any claim, damages or other liability, whether in an action of contract, tort or otherwise, arising from, out of or in connection with brook or its use, including any loss or change of data.
+
+These terms may change for future versions. A version you downloaded stays under the terms it came with.
+
+brook includes open-source software under its own licenses: see THIRD-PARTY-NOTICES.txt, published with each release.
