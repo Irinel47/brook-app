@@ -24,7 +24,7 @@ To check your download is the one published here: next to `brook.exe` on the rel
 
 ![query](screenshots/query.png)
 
-**Test.** On a table's **tests** tab, add tests from the list, or press **Suggest tests**: brook reads the table once and proposes the rules its data already follows. A failing test shows the rows that break it.
+**Test.** On a table's **tests** tab, add tests from the list, or press **Suggest tests**: brook reads the table once and proposes the rules its data already follows. A failing test shows the rows that break it, and the SQL behind it. Already have your own checks? Keep them as **snippets** (queries that use `{{table}}`): pick one on any table, fill in the column, and turn it into a test with **Use as test**.
 
 ![tests](screenshots/tests.png)
 
